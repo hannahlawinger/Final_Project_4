@@ -43,7 +43,9 @@ The final report is generated as an HTML file in the report folder.
 
 ## Docker
 
-The Docker image can be built by running `docker build -t image .`.
+The Docker image can be built by running `docker build -t hannahlawinger/image_finalproject .`.
 
-The Docker image can be run to create a report by running `docker run -it image bash`.
+The Docker image can be run to create a report by running `docker run -it hannahlawinger/image_finalproject bash`.
+
+The public image can be found at https://hub.docker.com/repository/docker/hannahlawinger/image_finalproject/general. 
 
