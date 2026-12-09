@@ -17,5 +17,5 @@ install:
 	Rscript -e "renv::restore(prompt = FALSE)"
 	
 
-report/Final_Project_2.html: image
-	docker run --rm -v "${PWD}/report":/project/report image
+report/Final_Project_2.html: hannahlawinger/image_finalproject
+	docker run --rm -v "${PWD}/report":/project/report hannahlawinger/image_finalproject
