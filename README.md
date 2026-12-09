@@ -23,11 +23,14 @@ This is the final cleaned dataset used for all analyses in the project.
 
 ## Generating the Final Report
 
+The `Makefile` utilizes install which restores the package environment used for project creation. Run `make install` to install the required R packages.
+
 To generate the final HTML report, run `make` from the project directory in a terminal.
 
-The `Makefile` executes the report-generation workflow using `Final_Project_2.Rmd` and the required output files.
+The `Makefile` executes the report-generation workflow and produces an html report using the required output files.
 
-The `Makefile` utilizes install which restores the package environment used for project creation.
+The `Makefile` contains a rule to perform a docker run command that mounts a local directory called report to the container in order to retrieve the output of the report.
+
 
 ## Project Outputs
 
@@ -36,5 +39,11 @@ The project generates the following files in the `Output/` directory:
 - **Table 1:** An `.rds` file containing the descriptive table.
 - **Figure 1:** A `.png` image of the figure.
 
-The final report is generated as an HTML file in the project directory.
+The final report is generated as an HTML file in the report folder.
+
+## Docker
+
+The Docker image can be built by running `docker build -t image .`.
+
+The Docker image can be run to create a report by running `docker run -it image bash`.
 
